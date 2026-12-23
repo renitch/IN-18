@@ -46,3 +46,10 @@ sh firmware/IN18Clock/build.sh COM5       # firmware: compile and flash (arduino
 pip install reportlab pillow              # schematic PDF
 CLOCK_SET=pro10 python hardware/schematic_source/clock_schematic_wired.py --outdir .
 ```
+
+## Licence
+
+Copyright (c) 2026 renitch
+
+- **Code** (`firmware/`): [MIT](LICENSE).
+- **Hardware** (`hardware/` with the schematic source, and `case/`): [CERN-OHL-P-2.0](hardware/LICENSE), CERN Open Hardware Licence Version 2 - Permissive.
